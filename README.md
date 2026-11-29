@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://app.notion.com/p/2d7f1bb7a95a83a3bafc010066f9ecfc"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-B87560?style=for-the-badge&amp;logo=notion&amp;logoColor=white" /></a>
+  <!-- <a href="https://app.notion.com/p/2d7f1bb7a95a83a3bafc010066f9ecfc"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-B87560?style=for-the-badge&amp;logo=notion&amp;logoColor=white" /></a> -->
   &nbsp;
   <a href="mailto:fineimagination@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-7D8B75?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
 </p>
